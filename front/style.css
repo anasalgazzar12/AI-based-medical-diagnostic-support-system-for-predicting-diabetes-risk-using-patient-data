@@ -68,10 +68,12 @@ body {
     color: #444;
 }
 #doctor-image{
-    background-image: url('../assets/doctor.png');
+    background-image: url('src/doctrIMG.png');
+    background-size: cover;
 }
 #patient-image{
-    background-image: url('../assets/patient.png');
+    background-image: url('src/patientIMG.png');
+    background-size: cover;
 }
 
 /* النص تحت المربع */
