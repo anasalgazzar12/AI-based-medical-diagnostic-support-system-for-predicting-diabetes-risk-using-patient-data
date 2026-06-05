@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>patient data intery </title>
+</head>
+<script src="script.js"></script>
+<body>
+    <div class="form-container">
+    <h2>مرحباً عزيزي المريض، الرجاء إدخال البيانات المطلوبة بمساعدة الممرض</h2>
+    <form id="patientForm" class="grid-form">
+        <div class="input-group"><label>الاسم رباعي</label><input type="text"></div>
+        <div class="input-group"><label>العمر</label><input type="number"></div>
+        <div class="input-group"><label>عدد مرات الحمل</label><input type="number"></div>
+        <div class="input-group"><label>سمك الجلد</label><input type="number"></div>
+        <div class="input-group"><label>Glucose</label><input type="number"></div>
+        <div class="input-group"><label>ضغط الدم</label><input type="number"></div>
+        <div class="input-group"><label>Insulin</label><input type="number"></div>
+        <div class="input-group"><label>BMI</label><input type="number"></div>
+        <div class="input-group full-width"><label>DiabetesPedigreeFunction</label><input type="text"></div>
+        
+        <div class="tips-box">
+            <strong>نصيحة عشوائية:</strong>
+            <p id="tipText">قد يكون من المفيد تناول اللحم مرة أسبوعياً بشرط أن يكون قليل الدهون</p>
+        </div>
+        
+        <button type="button" class="btn-send" onclick="sendData()">إرسال البيانات للطبيب</button>
+    </form>
+</div>
+</body>
+<style>
+.form-container { background-color: #b9f6a0; padding: 30px; border-radius: 10px; margin: 20px; }
+.grid-form { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+.input-group label { display: block; background: white; border: 1px solid #777; padding: 5px; margin-bottom: 5px; }
+.input-group input { width: 100%; padding: 8px; border: 1px solid #ccc; box-sizing: border-box; }
+.tips-box { grid-column: span 3; background: #e2fccb; border: 1px solid #777; padding: 20px; text-align: right; }
+.btn-send { background: #1a5fb4; color: white; padding: 15px 30px; border-radius: 25px; border: none; cursor: pointer; }
+</style>
+</html>

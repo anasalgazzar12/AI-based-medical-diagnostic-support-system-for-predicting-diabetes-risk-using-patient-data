@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة تحكم الطبيب</title>
+    <link rel="stylesheet" href="doctor-style.css">
+</head>
+<script src="script.js"></script>
+<body>
+
+    <header class="doctor-header">
+        <h1>مرحباً طبيب : فلان الفلاني</h1>
+        <div class="user-icon"></div>
+    </header>
+
+    <main class="dashboard-container">
+        <div class="main-green-card">
+            
+            <div class="data-display-section">
+                <div class="table-wrapper">
+                    <table class="patient-table">
+                        <thead>
+                            <tr>
+                                <th class="name-cell">الاسم</th>
+                                <th>العمر</th>
+                                <th>عدد مرات الحمل</th>
+                                <th>سمك الجلد</th>
+                                <th>Glucose</th>
+                                <th>ضغط الدم</th>
+                                <th>Insulin</th>
+                                <th>BMI</th>
+                                <th>DiabetesPedigreeFunction</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="name-val">فلان فلان الفلاني</td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="prediction-container">
+                    <div class="prediction-header">the result of prediction</div>
+                    <div class="prediction-result">
+                        </div>
+                </div>
+            </div>
+
+            <div class="search-management-section">
+                <div class="patient-list-container">
+                    <div class="patient-item">فلان فلان الفلاني</div>
+                    <div class="patient-item">فلان فلان الفلاني</div>
+                    <div class="patient-item">فلان فلان الفلاني</div>
+                    <div class="patient-item active">فلان فلان الفلاني <span class="cursor-pointer">🖱️</span></div>
+                </div>
+
+                <div class="search-bar-container">
+                    <div class="search-input-wrapper">
+                        <span>بحث عن مريض</span>
+                        <input type="text" placeholder="التاريخ 00/00/0000">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

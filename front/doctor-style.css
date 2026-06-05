@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fff;
+    direction: rtl;
+}
+
+/* الهيدر */
+.doctor-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 2px solid #ddd;
+    position: relative;
+}
+
+.doctor-header h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.user-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #3b82f6;
+    border-radius: 50%;
+    position: absolute;
+    left: 20px;
+}
+
+/* الحاوية الرئيسية */
+.dashboard-container {
+    padding: 40px;
+}
+
+.main-green-card {
+    background-color: #b9f6a0; /* اللون الأخضر المميز */
+    border: 1px solid #99d680;
+    padding: 30px;
+    min-height: 500px;
+}
+
+/* قسم الجدول والنتيجة */
+.data-display-section {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    background: white;
+    padding: 2px;
+}
+
+.table-wrapper {
+    flex: 4;
+}
+
+.patient-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.patient-table th, .patient-table td {
+    border: 1px solid #777;
+    padding: 8px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.patient-table th {
+    background-color: #f9f9f9;
+}
+
+.name-cell, .name-val {
+    min-width: 150px;
+}
+
+/* صندوق النتيجة */
+.prediction-container {
+    flex: 1;
+    border: 1px solid #777;
+    display: flex;
+    flex-direction: column;
+    background: white;
+}
+
+.prediction-header {
+    border-bottom: 1px solid #777;
+    padding: 5px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.prediction-result {
+    flex: 1;
+    min-height: 120px;
+}
+
+/* قسم البحث والقائمة */
+.search-management-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.patient-list-container {
+    background: white;
+    border: 1px solid #777;
+    width: 250px;
+}
+
+.patient-item {
+    padding: 8px 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.patient-item.active {
+    background-color: #f0f0f0;
+}
+
+.search-bar-container {
+    display: flex;
+    align-items: flex-start;
+}
+
+.search-input-wrapper {
+    background: white;
+    border: 1px solid #777;
+    border-radius: 25px;
+    padding: 5px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-input-wrapper input {
+    border: none;
+    outline: none;
+    padding: 8px;
+    text-align: center;
+}

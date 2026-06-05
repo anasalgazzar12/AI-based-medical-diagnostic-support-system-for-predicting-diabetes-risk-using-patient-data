@@ -1,0 +1,94 @@
+/* إعدادات الخط والاتجاه */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    direction: rtl; /* لضمان التنسيق العربي من اليمين لليسار */
+}
+
+/* الهيدر العلوي */
+.main-header {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.main-header h1 {
+    font-size: 22px;
+    font-weight: normal;
+    color: #333;
+    margin: 0;
+}
+
+/* الخط الفاصل الرمادي */
+.divider {
+    height: 1px;
+    background-color: #ddd;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+/* الحاوية التي تضع العناصر في المنتصف */
+.selection-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh; /* لتوسيط المربعات عمودياً */
+}
+
+/* ترتيب المربعات بجانب بعضها */
+.cards-container {
+    display: flex;
+    gap: 80px; /* المسافة بين المربعين */
+}
+
+/* تصميم الكارت (المربع الأخضر) */
+.user-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s; /* تأثير عند تمرير الماوس */
+}
+
+.user-card:hover {
+    transform: translateY(-5px); /* حركة بسيطة للأعلى عند اللمس */
+}
+
+/* المربع الأخضر */
+.image-box {
+    width: 280px;
+    height: 280px;
+    background-color: #b9f6a0; /* اللون الأخضر الفاتح من الصورة */
+    border: 1px solid #99d680;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: #444;
+}
+#doctor-image{
+    background-image: url('../assets/doctor.png');
+}
+#patient-image{
+    background-image: url('../assets/patient.png');
+}
+
+/* النص تحت المربع */
+.card-label {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #000;
+}
+
+/* التجاوب مع الشاشات الصغيرة (الجوال) */
+@media (max-width: 768px) {
+    .cards-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .image-box {
+        width: 200px;
+        height: 200px;
+    }
+}
